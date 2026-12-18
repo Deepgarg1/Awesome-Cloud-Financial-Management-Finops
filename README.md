@@ -62,7 +62,8 @@ The global Cloud Financial Management (FinOps) market size is estimated at **~$2
 | **[Ternary](https://ternary.app/)** 🔺 | Ternary | **~$100 Million** | **$1,000/month** (flat-rate starting spend band) | **14-day free trial** (multi-cloud spend assessment) | **Flat-rate multi-cloud FinOps platform** — Transparent spend-band pricing (no percentage-of-spend escalation) across AWS, Azure, and GCP. 🔺 |
 
 ---
-- **[FinOps Calculators](https://github.com/Deepgarg1/finops-calculators)** [![FinOps Calculators Stars](https://img.shields.io/github/stars/Deepgarg1/finops-calculators?style=social&color=white)](https://github.com/Deepgarg1/finops-calculators/stargazers) **Zero-dependency TypeScript calculation engines for Cloud Egress, LLM Inference break-even, Observability FinOps, and SaaS CAC Payback**, MIT licensed. **50 stars, 10 forks**. **Self-Hosted Financial Calculators** — powers interactive cloud unit economics simulation models at [https://thestorydesk.in/tools](https://thestorydesk.in/tools). 🧮
+
+
 
 ## 🔓 Open-Source GitHub Projects
 
@@ -100,6 +101,8 @@ The global Cloud Financial Management (FinOps) market size is estimated at **~$2
 
 - **[Focus CLI](https://github.com/finopsfoundation/focus-cli)** [![Focus CLI Stars](https://img.shields.io/github/stars/finopsfoundation/focus-cli?style=social&color=white)](https://github.com/finopsfoundation/focus-cli/stargazers)  
   **Reference CLI for FinOps Open Cost and Usage Specification (FOCUS)**, Apache-2.0 licensed. **420 stars, 55 forks**. Normalizes multi-cloud billing datasets from AWS, Azure, and GCP into standardized FOCUS schemas. 📐
+  
+- [FinOps Calculators](https://thestorydesk.in/tools) - Open FinOps TCO calculators for S3/R2/B2 egress, GPU inference, observability, and SaaS CAC.
 
 ---
 
